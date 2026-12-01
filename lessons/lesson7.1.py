@@ -67,6 +67,8 @@ class Zoo:
         print(f'Адрес: {self.address}, список животных: {self.animals_list}')
 
     def get_info(self):
+        pass
+
     def add_in_zoo(self, animal):
         self.animals_list.append(animal)
         animal.change_place(self.address)
